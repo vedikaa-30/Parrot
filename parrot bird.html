@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Favourite Bird - Parrot</title>
+    <style>
+        * 
+        {
+            box-sizing: border-box; 
+            margin: 0;
+            padding: 0;
+        }
+
+        body 
+        {
+            background-color: #c0d1cd;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #334155;
+            padding: 20px;
+        }
+
+        h1 
+        {
+            color: #92167d;
+            text-align: center;
+            text-shadow: 1px 1px 4px black, 0 2px 10px rgb(16, 221, 239), 0 0 5px red;
+            font-size: 4rem;
+            margin-top: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #975394;
+        }
+
+        h3 
+        {
+            color: #4a5d6e;
+            text-align: center;
+            text-shadow: 1px 3px 5px #fff;
+            font-size: 1.5rem;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        #home-page 
+        {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px; 
+            margin: 40px auto;
+            max-width: 1200px;
+        }
+
+        .hero-img 
+        {
+            flex: 1; 
+            display: flex;
+            justify-content: center;
+            img:hover
+            {
+                transform: scale(1.08);
+            }
+        }
+
+        .hero-img img 
+        {
+            max-width: 400px;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 15px;
+            box-shadow: 0 8px 16px rgba(26, 19, 19, 0.15);
+        }
+
+        .info 
+        {
+            flex: 1.2; 
+        }
+
+        .info p 
+        {
+            font-size: 1.1rem;
+            color: #f8fafc;
+            text-align: left;
+            line-height: 1.6;
+            background-color: #9c7294;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            text-indent: 20px;
+        }
+
+        #species
+        {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding-bottom: 60px;
+        }
+
+        #species h2 
+        {
+            font-size: 1.8rem;
+            color: #724d4d;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #724d4d;
+            padding-bottom: 10px;
+        }
+        
+        .species-grid
+         {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .info-species 
+        {
+            background-color: #4a6b82;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #5a829e;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+        }
+
+        .info-species h4 
+        {
+            color: #ffeaa7;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding-bottom: 5px;
+        }
+
+        .info-species p 
+        {
+            font-size: 0.95rem;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+        h2
+        {
+            font-size: 1.8rem;
+            color: #724d4d;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #724d4d;
+            padding-bottom: 10px;
+            padding-top: 30px;
+        }
+
+        #gallary
+        {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin: 0 auto;
+        }
+
+        .card 
+        {
+            background: #ffffff;
+            border-radius: 12px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .detail 
+        {
+            padding: 15px 20px;
+            background: #ffffff;
+            text-align: left;
+        }
+
+        .detail h3 
+        {
+            font-size: 18px;
+            color: #2d3748;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .pics 
+        {
+            width: 100%;
+            height: 260px;
+            img:hover {
+                transform: scale(1.05);}
+        }
+
+        .pics img 
+        {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .more-pics
+        {
+            color: rgb(7, 5, 5);
+            position: relative;
+            background-color: white;
+            h4:hover {
+                color:#5bd0e4;
+            }
+        }
+
+        .overlay-text
+        {
+            text-align: center;
+            width: 100%;
+            position: absolute;
+            padding-top: 50%;
+        }
+
+        .ref h2
+        {
+            font-size: 1.8rem;
+            color: #724d4d;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #724d4d;
+            padding-bottom: 10px;
+            padding-top: 30px; 
+        }
+    </style>
+</head>
+<body>
+        
+    <h1>Parrot</h1>
+    <h3>Welcome to the Colorful World of Parrots!</h3>
+
+    <div id="home-page">
+        <div class="hero-img">
+            <img src="parrot.jpg" alt="Beautiful Colorful Parrot">
+        </div>
+        
+        <div class="info">
+            <p>Parrots are some of the most colorful and exciting birds on Earth. 
+               They are famous for their beautiful, bright feathers and their amazing 
+               ability to copy human speech and funny household sounds. 
+               While most parrots love to live together in warm, tropical rainforests,
+               you can find them in all sorts of places around the world, 
+               from dry grasslands to snowy mountains. They are incredibly social creatures that 
+               love to travel and chat all day with their large families, 
+               and they are widely known as some of the smartest animals in the entire world.
+               Parrots are brilliant, colorful, and highly social birds known for their curved beaks,
+               unique grasping feet, and amazing ability to mimic human speech. Found mostly in tropical rainforests,
+               they eat seeds, fruits, and nuts, and are widely celebrated as some of the smartest animals on Earth.
+            </p>
+        </div>
+    </div>
+
+    <div id="species">
+        <h2>Famous Species of Parrots</h2>
+
+        <div class="species-grid">
+
+            <div class="info-species">
+                <h4>1. Indian Parrots</h4>
+                <p>The most common and well-known "Indian parrot" is actually the Rose-ringed Parakeet
+                    (often called Popat or Raghu locally). Known for its vibrant yellowish-green plumage,
+                    bright red beak, and a long, elegant tail, this medium-sized bird is incredibly adaptable
+                    and can be found across farms, forests, and bustling urban cities all over India.
+                </p>
+            </div>
+
+            <div class="info-species">
+                <h4>2. African Grey Parrots</h4>
+                <p>While they might look simple with their dusty grey feathers and bright red tails, 
+                   African Greys are widely considered the smartest birds on the planet. 
+                   They are absolute masters of mimicry. Instead of just repeating words, 
+                   they can actually understand meanings and context to contextually communicate with humans.
+                </p>
+            </div>
+
+            <div class="info-species">
+                <h4>3. Cockatoos</h4>
+                <p>Cockatoos are easily recognized by the dramatic crest of feathers on top of their heads, 
+                   which flips up like a crown whenever they are excited, surprised, or scared. 
+                   They are incredibly emotional, affectionate, and playful birds that love being
+                    the center of attention.
+                </p>
+            </div>
+
+            <div class="info-species">
+                <h4>4. Budgerigars (Budgies)</h4>
+                <p>Commonly known as parakeets or budgies, these are small, highly energetic, 
+                   and affectionate birds originally from Australia. Because of their tiny size, 
+                   cheerful whistling, and easy-going nature, they are among the most popular pet birds
+                    in the world.
+                </p>
+            </div>
+
+            <div class="info-species">
+                <h4>5. Lovebirds</h4>
+                <p>True to their name, Lovebirds are small, beautifully colored parrots known for forming deep, 
+                   lifelong emotional bonds with a single partner. They spend almost all their time
+                    sitting close together, grooming each other, and showing constant affection.
+                </p>
+            </div>
+
+            <div class="info-species">
+                <h4>6. Macaws</h4>
+                <p>Macaws are the largest of all parrots and are famous for their long,
+                   beautiful tails.  They have incredibly bright feathers in striking shades of red,
+                   blue, and yellow. Native to the tropical rainforests of South America, 
+                   these stunning birds can live for over 80 years.
+                </p>
+            </div>
+        </div>
+
+        <h2> Beautiful Pictures of Parrots</h2>
+
+        <div id="gallary">
+
+            <div class="card">
+                <div class="pics">
+                    <img src="indian parrot.jpg" alt="macaw">
+                </div>
+                <div class="detail">
+                    <h3>Indian Parrot</h3>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="pics">
+                    <img src="macaw parrot.jpg" alt="macaw">
+                </div>
+                <div class="detail">
+                    <h3>Macaw</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="pics">
+                    <img src="grey parrot.jpg" alt="grey">
+                </div>
+                <div class="detail">
+                    <h3>African Grey Parrot</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="pics">
+                    <img src="cockatoo parrot.jpg" alt="cockatoo">
+                </div>
+                <div class="detail">
+                    <h3>Cackatoo Parrot</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="pics">
+                    <img src="budgerigars parrot.jpg" alt="budgerigars">
+                </div>
+                <div class="detail">
+                    <h3>Budgerigars(Budgies)</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="pics">
+                    <img src="lovebird.jpg" alt="love bird">
+                </div>
+                <div class="detail">
+                    <h3>Love Bird</h3>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="pics">
+                    <img src="ringneck parrot.jpg" alt="ringneck parrot">
+                </div>
+                <div class="detail">
+                    <h3>Indian Ringneck Parrot</h3>
+                </div>
+            </div>
+
+            <a href="https://www.pinterest.com/ideas/parrot-images/894889064938/" target="blank" class="more-pics">
+
+            <div class="card">
+                <div class="pics">
+                    <img src="white back.jpg">
+                </div>
+                <div class="overlay-text">
+                    <h4>More Pictures</h4>
+                </div>
+            </div>
+
+            </a>
+
+        </div>
+
+        <div class="ref">
+            <h2>Referance :</h2>
+            <h4>Link : <a href="https://lafeber.com/pet-birds/species/parrot/"> 
+                 https://lafeber.com/pet-birds/species/parrot </a></h4>
+        </div>
+        
+</body>
+</html>
